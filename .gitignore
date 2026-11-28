@@ -18,3 +18,7 @@ venv/
 !POC_Mo/mo_app/test_vectors/*.csv
 captures/
 *.token
+
+# LightGBM shadow: downloaded by ops/setup_lightgbm.sh
+POC_Mo/mo_app/lightgbm_p6/
+POC_Mo/mo_app/lgb_venv/
